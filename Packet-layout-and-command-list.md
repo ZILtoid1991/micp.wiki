@@ -10,7 +10,7 @@
 * byte 4-5: Note ID. 0xFFFF is for simulcasting the notes, 0x0000 is addressing the channel itself. The standard is that notes begin from 0x0F00 for MIDI compatibility. Microtonal scales do not have to obey this rule.
 * byte 6-7: Master parameter, often to either address which parameter group is being addressed or velocity description.
 
-Parameter group, all UInt16 by default (if not noted otherwise):
+Parameter group, all big endian UInt16 by default (if not noted otherwise):
 * byte 8-9: Subparameter X, also the main one. In general the rest is intended for quicker data sending and supplementary data (eg. using a joystick instead of a modulation wheel, loading presets, 3D panning) as the rest of the data will reset if no data passed.
 * byte 10-11: Subparameter Y.
 * byte 12-13: Subparameter Z.
